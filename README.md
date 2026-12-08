@@ -1,20 +1,23 @@
 # 👋 Hi, I'm Tsietsi Mofokeng
 
 <p align="center">
-  💻 Final-Year BSc Computer Science & Information Systems Student at Wits University <br/>
-  🚀 Full-Stack Developer & Systems/Business Analyst Enthusiast
+  💻 BSc Computer Science & Information Systems Graduate, University of the Witwatersrand (July 2026) <br/>
+  🎓 Starting BCom Honours (Information Systems) at Wits, January 2027 <br/>
+  🚀 Full-Stack Developer & Systems/Business Analyst
 </p>
 
 ---
 
 ## 🚀 About Me
 
-I am a Computer Science and Information Systems student passionate about building **scalable, real-world applications** and understanding how systems solve real business problems.
+I am a Computer Science and Information Systems graduate passionate about building **scalable, real-world applications** and understanding how systems solve real business problems.
 
 I have experience in:
 - Full-stack web development  
+- Relational database design  
 - System design and analysis  
 - Requirements gathering and documentation  
+- Automated testing and CI  
 - Cloud-based systems  
 
 I enjoy working across both technical and analytical aspects of systems — from **understanding user needs** to **building complete solutions**.
@@ -24,13 +27,19 @@ I enjoy working across both technical and analytical aspects of systems — from
 ## 🧠 Tech Stack
 
 **Languages**  
-JavaScript • TypeScript • C++ • Python • SQL  
+JavaScript • TypeScript • C# • SQL • C++ • Python  
 
 **Frameworks & Tools**  
-React • Node.js • Express • Tailwind CSS • Firebase • Git  
+React • Vite • Node.js • Express • Tailwind CSS • Firebase • Git • GitHub Actions • Vitest  
+
+**Databases**  
+PostgreSQL (Supabase) • MongoDB • MySQL  
 
 **Cloud & Systems**  
 Microsoft Azure • Linux • REST APIs  
+
+**Data & Reporting**  
+Power BI • Power Query • DAX  
 
 **Analysis & Design**  
 Requirements Gathering • UML Diagrams • System Documentation • Testing  
@@ -47,11 +56,27 @@ A real-world full-stack system designed for school operations.
 
 - Built an admin dashboard with full CRUD functionality  
 - Implemented staff submission and approval workflow  
+- Role-based access using Supabase Auth and Row Level Security  
+- 45 automated tests run on every change with GitHub Actions CI  
 - Developed a public-facing school platform  
 
 **Role:** Sole Developer — designed and built the system end-to-end  
 
 Presented to school leadership; positive feedback received and adoption under consideration.
+
+---
+
+### 📈 Sales Reporting & Analytics System (Client Project)
+
+Worked directly with a client to replace manual sales reporting and commission processes with a software system.  
+
+- Analysed requirements and designed the relational Supabase (PostgreSQL) database  
+- Supports 24 users across three roles  
+- Implemented commission calculations from documented business rules  
+- Added input validation and exception handling  
+- Built interactive management dashboards  
+
+**Role:** Systems Analyst & Developer (team project). Code is private at the client's request.  
 
 ---
 
@@ -79,6 +104,12 @@ A full-stack application for managing student academic results.
 
 ---
 
+### 📉 [Sales & Commission Dashboard (Power BI)](https://github.com/Tsiika165/powerbi-sales-dashboard)
+
+Cleaned a simulated 3,000-row dataset in Power Query, wrote DAX measures and built an interactive dashboard, documenting data-quality issues and assumptions in the README.  
+
+---
+
 ### 📡 [SignalSense](https://github.com/NsovoNkunaSA/SignalSense)
 
 A collaborative application for signal data analysis.  
@@ -92,9 +123,10 @@ A collaborative application for signal data analysis.
 
 ---
 
-## 🌱 Currently Learning
+## 🌱 Currently
 
-- System design and architecture  
+- Starting BCom Honours (Information Systems) at Wits, January 2027  
+- Learning system design and architecture  
 - Cloud deployment (Azure)  
 - DevOps fundamentals  
 
@@ -105,6 +137,7 @@ A collaborative application for signal data analysis.
 - Building scalable backend systems  
 - Designing production-ready applications  
 - Translating business requirements into technical solutions  
+- Open to junior software engineering and business analyst roles in South Africa  
 
 ---
 
@@ -112,6 +145,7 @@ A collaborative application for signal data analysis.
 
 - GitHub: https://github.com/Tsiika165  
 - LinkedIn: https://www.linkedin.com/in/tsietsi-mofokeng  
+- Portfolio: https://tsiika165.github.io/portfolio  
 
 ---
 
