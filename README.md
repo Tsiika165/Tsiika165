@@ -2,7 +2,6 @@
 
 <p align="center">
   💻 BSc Computer Science & Information Systems Graduate, University of the Witwatersrand (July 2026) <br/>
-  🎓 Starting BCom Honours (Information Systems) at Wits, January 2027 <br/>
   🚀 Full-Stack Developer & Systems/Business Analyst
 </p>
 
@@ -125,7 +124,7 @@ A collaborative application for signal data analysis.
 
 ## 🌱 Currently
 
-- Starting BCom Honours (Information Systems) at Wits, January 2027  
+- Learning Power BI (data modelling, Power Query and DAX) through self-study and projects  
 - Learning system design and architecture  
 - Cloud deployment (Azure)  
 - DevOps fundamentals  
